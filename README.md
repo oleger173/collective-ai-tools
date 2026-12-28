@@ -377,6 +377,7 @@ Use these hashtags in search to filter out the tools
 ## Customer Support
 
 - [Hellomatik](https://hellomatik.com) - AI agents that prepare a company's decisions from one blueprint of its data, procedures and formulas, for an approver to accept, amend or reject. `#paid`
+- [ExoChat](https://exo-chat.com/ai-chatbot-for-customer-service/?utm_source=github-collectiveaitools&utm_medium=github&utm_campaign=exochat) - AI customer service agent that answers routine support questions from a company's help center and store data and hands the rest to a person; paid per resolved question. `#paid`
 - [Mary4Beauty Agent Skill](https://mary4.beauty/agents/) - Open-source agent skill that checks current treatment details, first-visit guidance, directions, and booking links from a Fellbach skincare studio. `#free` `#opensource`
 - [Tongyi Xiaomi](https://tongyi.aliyun.com/) - Outbound calling and dialogue robots for business. `#free`
 - [CallForMe](https://callforme.tel) - Remote MCP server that lets Claude, ChatGPT or any agent phone a business, wait on hold and bring back a transcript. $1 per answered call. `#paid` `#mcp`
